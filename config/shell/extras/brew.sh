@@ -7,8 +7,8 @@ elif [ "$(uname -s)" = "Linux" ] && [ -x /home/linuxbrew/.linuxbrew/bin/brew ]; 
   _brew_prefix=/home/linuxbrew/.linuxbrew
 fi
 if [ -n "${_brew_prefix:-}" ]; then
-  export HOMEBREW_BREW_GIT_REMOTE="https://mirrors.cernet.edu.cn/homebrew/brew.git"
-  export HOMEBREW_CORE_GIT_REMOTE="https://mirrors.cernet.edu.cn/homebrew/homebrew-core.git"
+  export HOMEBREW_BREW_GIT_REMOTE="https://avoidtuna.mirrors.cernet.edu.cn/homebrew/brew.git"
+  export HOMEBREW_CORE_GIT_REMOTE="https://avoidtuna.mirrors.cernet.edu.cn/homebrew/homebrew-core.git"
   [ -d "$_brew_prefix/opt/ffmpeg-full/bin" ] && export PATH="$_brew_prefix/opt/ffmpeg-full/bin:$PATH"
   unset _brew_prefix
 fi

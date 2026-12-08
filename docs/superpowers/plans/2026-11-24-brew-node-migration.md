@@ -46,7 +46,7 @@ Expected: installs `node` (stable 26.13.1) plus dependencies (icu4c, libuv, open
 
 Contingency — if the bottle download from ghcr.io stalls or fails (China network), retry with the CERNET bottles mirror for this command only:
 ```bash
-HOMEBREW_BOTTLE_DOMAIN=https://mirrors.cernet.edu.cn/homebrew-bottles /home/linuxbrew/.linuxbrew/bin/brew install node
+HOMEBREW_BOTTLE_DOMAIN=https://avoidtuna.mirrors.cernet.edu.cn/homebrew-bottles /home/linuxbrew/.linuxbrew/bin/brew install node
 ```
 
 - [ ] **Step 2: Verify version and global prefix**

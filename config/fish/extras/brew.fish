@@ -11,7 +11,7 @@ if test -n "$brew_prefix"
     set -gx HOMEBREW_PREFIX $brew_prefix
     set -gx HOMEBREW_CELLAR $brew_prefix/Cellar
     fish_add_path --path $brew_prefix/bin $brew_prefix/sbin
-    set -gx HOMEBREW_BREW_GIT_REMOTE "https://mirrors.cernet.edu.cn/homebrew/brew.git"
-    set -gx HOMEBREW_CORE_GIT_REMOTE "https://mirrors.cernet.edu.cn/homebrew/homebrew-core.git"
+    set -gx HOMEBREW_BREW_GIT_REMOTE "https://avoidtuna.mirrors.cernet.edu.cn/homebrew/brew.git"
+    set -gx HOMEBREW_CORE_GIT_REMOTE "https://avoidtuna.mirrors.cernet.edu.cn/homebrew/homebrew-core.git"
     fish_add_path --path $brew_prefix/opt/ffmpeg-full/bin
 end
